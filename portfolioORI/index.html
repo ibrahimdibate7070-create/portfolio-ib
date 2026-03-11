@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Ibrahim Dibate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Ibrahim<span>Dibate</span></div>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#evaluation">Évaluation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Bonjour, je suis <span>Ibrahim Dibate</span></h1>
+                <p id="slogan"></p>
+                <a href="#contact" class="btn">Me contacter</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Photo de Ibrahim Dibate" onerror="this.src='https://via.placeholder.com/300x300?text=Ma+Photo'">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">À propos de moi</h2>
+        <div class="about-container">
+            <p>Étudiant motivé et passionné par l'informatique, je développe actuellement mes compétences en programmation et en maintenance système. Curieux de nature, j'aime comprendre comment les technologies fonctionnent et je cherche constamment à relever de nouveaux défis techniques pour enrichir mon apprentissage.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Mes Compétences</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Front-End Development</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-terminal"></i> Programmation</h3>
+                <ul>
+                    <li>Langage C</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Outils de Développement</h3>
+                <ul>
+                    <li>Utilisation de GitHub</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-desktop"></i> Informatique & Maintenance</h3>
+                <ul>
+                    <li>Installation de systèmes d'exploitation</li>
+                    <li>Installation de logiciels</li>
+                    <li>Activation de Windows</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-file-word"></i> Bureautique</h3>
+                <ul>
+                    <li>Microsoft Word</li>
+                    <li>Microsoft PowerPoint</li>
+                    <li>Microsoft Excel</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-brain"></i> Compétences analytiques</h3>
+                <ul>
+                    <li>Raisonnement et logique mathématique</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Me Contacter</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Prenez contact</h3>
+                <p><i class="fas fa-envelope"></i> ibrahimdibate7070@gmail.com</p>
+                <a href="https://wa.me/22373740441" target="_blank" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Contactez-moi sur WhatsApp
+                </a>
+            </div>
+            <div class="contact-form">
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                    <input type="text" name="subject" placeholder="Sujet">
+                    <textarea name="message" placeholder="Votre message" required></textarea>
+                    <label>Joindre un fichier :</label>
+                    <input type="file" name="attachment">
+                    <button type="submit" class="btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="evaluation" class="evaluation">
+        <h2 class="section-title">Évaluez mon portfolio</h2>
+        <div class="evaluation-card">
+            <label>Votre avis :</label>
+            <select id="evaluation-select">
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Très bon</option>
+                <option value="3">⭐⭐⭐ Bon</option>
+                <option value="2">⭐⭐ Moyen</option>
+                <option value="1">⭐ À améliorer</option>
+            </select>
+            <button id="submit-evaluation" class="btn">Envoyer l'avis</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Ibrahim Dibate. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
